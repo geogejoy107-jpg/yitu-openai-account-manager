@@ -1,0 +1,6 @@
+dist/
+*.skill
+.DS_Store
+**/config/local.json
+**/logs/
+**/state/

@@ -1,0 +1,8 @@
+{
+  "openclaw": {
+    "primary_agent": "main"
+  },
+  "cockpit": {
+    "app_path": "/Applications/Cockpit Tools.app"
+  }
+}
